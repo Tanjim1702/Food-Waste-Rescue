@@ -1,0 +1,163 @@
+
+/* Registration Page */
+
+.register-page {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(15, 65, 35, 0.50),
+            rgba(15, 65, 35, 0.50)
+        ),
+        url("../hero-images/login-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+}
+
+/* Registration Container */
+
+.register-container {
+    width: 100%;
+    max-width: 520px;
+}
+
+/* Registration Card */
+
+.register-card {
+    background: #ffffff;
+    padding: 35px 40px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Brand */
+
+.register-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+    margin-bottom: 22px;
+
+    color: #198754;
+    text-decoration: none;
+
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.register-brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+/* Heading */
+
+.register-card h1 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.register-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Form */
+
+.register-card .form-control {
+    padding: 11px 12px;
+}
+
+.register-card .form-label {
+    font-weight: 600;
+}
+
+.register-button {
+    padding: 12px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* Password */
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 45px;
+}
+
+.password-wrapper button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    border: none;
+    background: transparent;
+
+    color: #666;
+    font-size: 19px;
+}
+
+/* Links */
+
+.login-link {
+    text-align: center;
+    margin-top: 22px;
+    margin-bottom: 18px;
+}
+
+.login-link a {
+    color: #198754;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    color: #666;
+    text-decoration: none;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .register-card {
+        padding: 25px 20px;
+    }
+
+    .register-brand {
+        font-size: 20px;
+    }
+
+    .register-brand img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .register-page {
+        background-attachment: scroll;
+    }
+
+}

@@ -1,0 +1,79 @@
+
+/* ==========================================
+   DONOR PROFILE PAGE
+========================================== */
+
+
+.profile-layout {
+    width: 100%;
+}
+
+.profile-navigation {
+    position: sticky;
+    top: 20px;
+}
+
+.profile-tab {
+    transition:
+        background .2s ease,
+        color .2s ease;
+}
+
+.profile-tab.active {
+    font-weight: 700;
+}
+
+.profile-panel {
+    min-height: 480px;
+}
+
+.profile-save {
+    transition: background .2s ease;
+}
+
+.profile-save:focus-visible,
+.profile-tab:focus-visible {
+    outline: 3px solid rgba(68, 152, 73, .3);
+    outline-offset: 3px;
+}
+
+.profile-field input:disabled,
+.profile-field select:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+}
+
+@media (max-width: 850px) {
+
+    .profile-navigation {
+        position: static;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .profile-overview {
+        padding: 15px;
+    }
+
+    .profile-avatar {
+        width: 52px;
+        height: 52px;
+        min-width: 52px;
+        min-height: 52px;
+        flex: 0 0 52px;
+        font-size: 21px;
+    }
+
+    .profile-avatar img {
+        width: 52px;
+        height: 52px;
+        min-width: 52px;
+        min-height: 52px;
+        max-width: 52px;
+        max-height: 52px;
+    }
+
+}

@@ -1,0 +1,95 @@
+
+/* DONOR PROFILE PICTURE */
+
+.profile-avatar {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    border-radius: 50%;
+    background: #e9f3e6;
+    color: #347f3d;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    font: 700 25px 'Playfair Display', serif;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    background: #f0f7ed;
+}
+
+.sidebar-profile img,
+.sidebar-profile .avatar-fallback {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sidebar-profile .avatar-fallback {
+    display: grid;
+    place-items: center;
+    background: #dcebd8;
+    color: #347f3d;
+    font-weight: 700;
+}
+
+.sidebar-profile-info {
+    min-width: 0;
+}
+
+.sidebar-profile-info strong {
+    display: block;
+    color: #194623;
+    font-size: 13px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.sidebar-profile-info span {
+    color: #829083;
+    font-size: 11px;
+}
+
+.profile-picture-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    background: #fff;
+    border: 1px solid #e2eae0;
+    border-radius: 10px;
+}
+
+.profile-picture-form label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #294c31;
+}
+
+.profile-picture-form input[type="file"] {
+    max-width: 100%;
+    font-size: 12px;
+}
+
+.profile-picture-form small {
+    color: #879388;
+    font-size: 10px;
+}

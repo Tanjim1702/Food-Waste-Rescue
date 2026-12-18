@@ -1,0 +1,441 @@
+/* =====================================
+   REQUEST HISTORY PAGE
+===================================== */
+
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.history-heading h1 {
+    color: #073d28;
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+    margin-bottom: 7px;
+}
+
+.history-heading p {
+    color: #78877e;
+    font-size: 13px;
+}
+
+.history-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 16px;
+    background: #0b4b30;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.history-back-button:hover {
+    background: #16813e;
+}
+
+
+/* =====================================
+   SUMMARY CARDS
+===================================== */
+
+.history-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.history-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e4ece5;
+    border-radius: 11px;
+}
+
+.history-summary-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    font-size: 19px;
+}
+
+.history-summary-icon.total {
+    background: #e9f3eb;
+    color: #17613a;
+}
+
+.history-summary-icon.completed {
+    background: #e6f5e9;
+    color: #21834a;
+}
+
+.history-summary-icon.rejected {
+    background: #fcebea;
+    color: #c84b45;
+}
+
+.history-summary-icon.cancelled {
+    background: #fff3df;
+    color: #bd8125;
+}
+
+.history-summary-card span {
+    display: block;
+    color: #78877e;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.history-summary-card h2 {
+    color: #123b2b;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+
+/* =====================================
+   HISTORY PANEL
+===================================== */
+
+.history-panel {
+    padding: 23px;
+    background: white;
+    border: 1px solid #e4ece5;
+    border-radius: 12px;
+}
+
+.history-panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.history-panel-heading h2 {
+    color: #123b2b;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.history-panel-heading p {
+    color: #87948b;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   FILTER BUTTONS
+===================================== */
+
+.history-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #edf1ed;
+}
+
+.history-filters a {
+    padding: 9px 15px;
+    color: #65756a;
+    background: #f4f7f4;
+    border: 1px solid #e6ece6;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.history-filters a:hover,
+.history-filters a.active {
+    color: white;
+    background: #0b4b30;
+    border-color: #0b4b30;
+}
+
+
+/* =====================================
+   HISTORY CARDS
+===================================== */
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.history-card {
+    display: flex;
+    gap: 19px;
+    padding: 17px;
+    border: 1px solid #e6ede6;
+    border-radius: 10px;
+    background: #fff;
+    transition: 0.2s;
+}
+
+.history-card:hover {
+    border-color: #b8d4bd;
+    box-shadow: 0 5px 16px rgba(15, 67, 38, 0.05);
+}
+
+.history-food-image {
+    width: 155px;
+    min-width: 155px;
+    height: 145px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #f0f5f0;
+}
+
+.history-food-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.history-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8aa18d;
+    font-size: 35px;
+}
+
+.history-card-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.history-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.history-card-top h3 {
+    color: #123b2b;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.history-category {
+    display: inline-block;
+    padding: 5px 9px;
+    color: #287246;
+    background: #edf6ee;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.history-status {
+    display: inline-block;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.history-status.completed {
+    color: #197342;
+    background: #e5f5e9;
+}
+
+.history-status.rejected {
+    color: #bd403a;
+    background: #fcebea;
+}
+
+.history-status.cancelled {
+    color: #a66e17;
+    background: #fff2dd;
+}
+
+
+/* =====================================
+   REQUEST DETAILS
+===================================== */
+
+.history-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 18px;
+}
+
+.history-details p {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    color: #718077;
+    font-size: 11px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.history-details p i {
+    color: #27804a;
+    font-size: 13px;
+}
+
+.history-details strong {
+    color: #284b37;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   CARD FOOTER
+===================================== */
+
+.history-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 17px;
+    padding-top: 13px;
+    border-top: 1px solid #edf1ed;
+}
+
+.history-request-id {
+    color: #8b988e;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.history-view-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 13px;
+    color: white;
+    background: #0b4b30;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.history-view-button:hover {
+    background: #16813e;
+}
+
+
+/* =====================================
+   EMPTY STATE
+===================================== */
+
+.history-empty {
+    padding: 55px 20px;
+    text-align: center;
+    background: #f8fbf8;
+    border: 1px dashed #cbdccb;
+    border-radius: 11px;
+}
+
+.history-empty > i {
+    color: #16813e;
+    font-size: 42px;
+}
+
+.history-empty h3 {
+    margin: 13px 0 7px;
+    color: #123b2b;
+    font-size: 17px;
+}
+
+.history-empty p {
+    color: #78877e;
+    font-size: 12px;
+}
+
+.history-empty a {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 10px 15px;
+    color: white;
+    background: #0b4b30;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1050px) {
+    .history-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .history-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .history-card {
+        flex-direction: column;
+    }
+
+    .history-food-image {
+        width: 100%;
+        height: 190px;
+    }
+
+    .history-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .history-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .history-panel {
+        padding: 15px;
+    }
+
+    .history-card {
+        padding: 12px;
+    }
+
+    .history-card-top {
+        flex-direction: column;
+    }
+
+    .history-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .history-heading h1 {
+        font-size: 24px;
+    }
+}

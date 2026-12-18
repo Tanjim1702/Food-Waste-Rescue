@@ -1,0 +1,273 @@
+
+/* =================================
+   FOOD WASTE RESCUE - INFO PAGES
+================================= */
+
+/* Hero sections */
+.info-hero,
+.about-hero {
+    background: linear-gradient(120deg, #e8f5df, #f7fbf2);
+    padding: 75px 0;
+}
+
+.info-hero h1,
+.about-hero h1 {
+    color: #064b25;
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.info-hero p,
+.about-hero p {
+    color: #31563b;
+    font-size: 1.05rem;
+}
+
+.hero-icon {
+    font-size: 8rem;
+    color: #218838;
+    margin: 0 10px;
+}
+
+.about-hero-icon {
+    font-size: 10rem;
+    color: #218838;
+}
+
+/* Section headings */
+.section-heading {
+    color: #064b25;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* Four process steps */
+.step-card {
+    background-color: #f5faef;
+    border: 1px solid #e0edd7;
+    border-radius: 18px;
+    padding: 28px 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 70, 30, 0.10);
+}
+
+.step-num {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #218838;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+}
+
+.step-icon {
+    display: block;
+    color: #218838;
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.step-card h4 {
+    color: #064b25;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    color: #555;
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+/* Donor and Receiver process cards */
+.process-card {
+    background-color: white;
+    border: 1px solid #e1eadb;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.process-card h2 {
+    color: #064b25;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.process-card ol {
+    padding-left: 22px;
+}
+
+.process-card li {
+    padding-left: 8px;
+    margin-bottom: 22px;
+    color: #218838;
+}
+
+.process-card li strong {
+    color: #183c25;
+}
+
+.process-card li p {
+    color: #666;
+    margin: 5px 0 0;
+}
+
+/* Why it matters */
+.why-section {
+    background-color: #edf6e7;
+}
+
+.why-section h2 {
+    color: #064b25;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.why-section p {
+    color: #405d45;
+    line-height: 1.8;
+}
+
+/* About project card */
+.about-project-card {
+    background-color: #f1f8eb;
+    border-radius: 18px;
+    padding: 32px;
+    height: 100%;
+    text-align: center;
+}
+
+.about-card-icon {
+    color: #218838;
+    font-size: 3.5rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.about-project-card h3 {
+    color: #064b25;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.about-project-card p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Mission and vision */
+.mission-section {
+    background-color: #f4f9ef;
+}
+
+.mission-card {
+    background-color: white;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.mission-card i {
+    color: #218838;
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.mission-card h3 {
+    color: #064b25;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.mission-card p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Benefits */
+.benefit-card {
+    background-color: #f5faef;
+    border-radius: 18px;
+    padding: 30px 22px;
+}
+
+.benefit-card i {
+    color: #218838;
+    font-size: 2.8rem;
+    display: block;
+    margin-bottom: 18px;
+}
+
+.benefit-card h4 {
+    color: #064b25;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.benefit-card p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* About call to action */
+.about-cta {
+    background: linear-gradient(120deg, #075c2b, #16823e);
+    color: white;
+}
+
+.about-cta h2 {
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.about-cta p {
+    font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+    background-color: #f5f8f2;
+    color: #31563b;
+}
+
+/* Mobile adjustments */
+@media (max-width: 767px) {
+
+    .info-hero,
+    .about-hero {
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .hero-icon {
+        font-size: 5rem;
+    }
+
+    .about-hero-icon {
+        font-size: 6rem;
+    }
+
+    .process-card {
+        padding: 22px;
+    }
+
+    .about-project-card,
+    .mission-card {
+        padding: 25px;
+    }
+}

@@ -1,0 +1,147 @@
+
+/* Login Page */
+
+/* Login Page Background */
+
+.login-page {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(15, 65, 35, 0.55),
+            rgba(15, 65, 35, 0.55)
+        ),
+        url("../hero-images/login-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 480px;
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Brand */
+
+.login-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    text-decoration: none;
+    color: #198754;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.login-brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+/* Heading */
+
+.login-card h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* Password */
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 45px;
+}
+
+.password-wrapper button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #666;
+    font-size: 19px;
+}
+
+/* Form */
+
+.login-card .form-control {
+    padding: 12px;
+}
+
+.login-button {
+    padding: 12px;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+/* Links */
+
+.forgot-link,
+.register-link a {
+    color: #198754;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    color: #666;
+    text-decoration: none;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .login-card {
+        padding: 25px 20px;
+    }
+
+    .login-brand {
+        font-size: 20px;
+    }
+
+    .login-brand img {
+        width: 42px;
+        height: 42px;
+    }
+
+}
